@@ -6,8 +6,6 @@
 
 
 
-
-
 All three above indices treats 🇹🇼 as Emerging Market.
 
 🇹🇼: foreign institutional investor can only buy up-to US$100 million worth of TWD every day.  maintained by Central Bank of 🇹🇼 (CBC)

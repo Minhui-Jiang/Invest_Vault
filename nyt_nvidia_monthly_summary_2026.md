@@ -6,20 +6,20 @@ The analysis identified **111 distinct written items**, classified as **27 posit
 
 **These are partial retrieval counts, not a complete census of NYT publications.** Coverage is particularly incomplete for January–April; later months may also contain missing articles.
 
-| Month, 2026 | Written items identified | Positive | Negative | Negative share | Low-confidence labels |
-|---|---:|---:|---:|---:|---:|
-| January | 1 | 1 | 0 | 0.0% | 0 |
-| February | 3 | 1 | 2 | 66.7% | 0 |
-| March | 2 | 0 | 2 | 100.0% | 1 |
-| April | 0 found* | — | — | — | — |
-| May | 5 | 3 | 2 | 40.0% | 1 |
-| June | 3 | 2 | 1 | 33.3% | 0 |
-| July | 4 | 2 | 2 | 50.0% | 3 |
-| August | 4 | 2 | 2 | 50.0% | 0 |
-| September | 11 | 4 | 7 | 63.6% | 4 |
-| October | 2 | 1 | 1 | 50.0% | 1 |
-| November 1–18 | 76 | 11 | 65 | 85.5% | 10 |
-| **Total** | **111** | **27** | **84** | **75.7%** | **20** |
+| Month, 2026   | Written items identified | Positive | Negative | Negative share | Low-confidence labels |
+| ------------- | -----------------------: | -------: | -------: | -------------: | --------------------: |
+| January       |                        1 |        1 |        0 |           0.0% |                     0 |
+| February      |                        3 |        1 |        2 |          66.7% |                     0 |
+| March         |                        2 |        0 |        2 |         100.0% |                     1 |
+| April         |                 0 found* |        — |        — |              — |                     — |
+| May           |                        5 |        3 |        2 |          40.0% |                     1 |
+| June          |                        3 |        2 |        1 |          33.3% |                     0 |
+| July          |                        4 |        2 |        2 |          50.0% |                     3 |
+| August        |                        4 |        2 |        2 |          50.0% |                     0 |
+| September     |                       11 |        4 |        7 |          63.6% |                     4 |
+| October       |                        2 |        1 |        1 |          50.0% |                     1 |
+| November 1–18 |                       76 |       11 |       65 |          85.5% |                    10 |
+| **Total**     |                  **111** |   **27** |   **84** |      **75.7%** |                **20** |
 
 *April's “0 found” means no qualifying article was located. It does not mean NYT published no relevant articles.*
 
